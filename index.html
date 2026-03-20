@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 1 - Visto Garantido</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+        
+        .week-info {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .post {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .post:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.2);
+        }
+        
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .post-title {
+            color: #667eea;
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+        
+        .post-tag {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        
+        .arte-section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px dashed #667eea;
+        }
+        
+        .arte-section h3 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .arte-section h3::before {
+            content: "🎨";
+            font-size: 1.3em;
+        }
+        
+        .arte-content {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            white-space: pre-line;
+            line-height: 1.8;
+        }
+        
+        .legenda-section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px solid #e0e0e0;
+        }
+        
+        .legenda-section h3 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .legenda-section h3::before {
+            content: "📝";
+            font-size: 1.3em;
+        }
+        
+        .legenda-content {
+            color: #333;
+            line-height: 1.8;
+        }
+        
+        .stories-section {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+        
+        .stories-section h3 {
+            color: #c0392b;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 1.5em;
+        }
+        
+        .story-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #c0392b;
+        }
+        
+        .story-number {
+            color: #c0392b;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .hashtags {
+            color: #667eea;
+            font-style: italic;
+            margin-top: 15px;
+            line-height: 1.8;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .post-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🇺🇸 VISTO GARANTIDO</h1>
+            <div class="subtitle">Planejamento de Conteúdo - Instagram</div>
+        </div>
+        
+        <div class="week-info">
+            <h2>📅 SEMANA 1: 24 a 28 de Março de 2026</h2>
+            <p>Segunda, Quarta e Sexta-feira • 3 Posts + Stories Diários</p>
+        </div>
+
+        <!-- POST 1 -->
+        <div class="post">
+            <div class="post-header">
+                <div class="post-title">📌 SEGUNDA-FEIRA - 24/03</div>
+                <div class="post-tag">EDUCACIONAL</div>
+            </div>
+            
+            <div class="arte-section">
+                <h3>Texto da Arte</h3>
+                <div class="arte-content">5 ERROS QUE NEGAM 
+SEU VISTO AMERICANO
+
+❌ Erro 1: DS-160 com inconsistências
+❌ Erro 2: Documentos desorganizados
+❌ Erro 3: Nervosismo na entrevista
+❌ Erro 4: Respostas contraditórias
+❌ Erro 5: Falta de vínculo com o Brasil
+
+VISTO GARANTIDO</div>
+            </div>
+            
+            <div class="legenda-section">
+                <h3>Legenda/Texto Auxiliar</h3>
+                <div class="legenda-content">
+                    <p>🚨 Sabia que 1 erro pode custar sua aprovação?</p>
+                    
+                    <p>A entrevista no consulado dura em média 3 a 5 minutos. Parece pouco, né? Mas é nesse curto período que o oficial consular decide o destino do seu visto.</p>
+                    
+                    <p>E olha só: a maioria das negativas acontece por erros que poderiam ser evitados! 😰</p>
+                    
+                    <p>📌 O DS-160 tem mais de 20 páginas e qualquer informação inconsistente pode levantar suspeitas.</p>
+                    
+                    <p>📌 Chegar com documentos bagunçados demonstra despreparo.</p>
+                    
+                    <p>📌 Gaguejar ou contradizer informações do formulário pode ser fatal.</p>
+                    
+                    <p>📌 Não demonstrar vínculos fortes com o Brasil (emprego, família, bens) é o erro mais comum.</p>
+                    
+                    <p>💡 A BOA NOTÍCIA? Com a assessoria certa, você evita essas armadilhas e chega 100% preparado para conquistar seu visto!</p>
+                    
+                    <p>Na Visto Garantido, analisamos seu perfil, organizamos seus documentos E fazemos 3 simulações de entrevista com você.</p>
+                    
+                    <p>Assim, você vai tranquilo e confiante para o consulado! 🇺🇸✈️</p>
+                    
+                    <p>👉 Quer saber como funciona nossa assessoria? Manda um "QUERO" nos comentários!</p>
+                    
+                    <div class="hashtags">#VistoAmericano #VistoEUA #VistoB2 #VistoTurismo #Consulado #IntervistaConsular #EUA #ViagemEUA #DisneyWorld #Orlando #Miami #NovaYork</div>
+                </div>
+            </div>
+            
+            <div class="stories-section">
+                <h3>📱 Stories do Dia</h3>
+                <div class="story-item">
+                    <span class="story-number">Story 1:</span> "Bom dia! ☀️ Hoje vou te contar os 5 erros que mais negam vistos" + CTA arrasta
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 2-6:</span> Cada erro explicado individualmente (1 por story com visual impactante)
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 7:</span> "Qual desses erros você tem medo de cometer? 🤔" + Caixinha de perguntas
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 8:</span> "E se eu te contar que dá pra evitar TODOS esses erros? 👀" + CTA Direct
+                </div>
+            </div>
+        </div>
+
+        <!-- POST 2 -->
+        <div class="post">
+            <div class="post-header">
+                <div class="post-title">📌 QUARTA-FEIRA - 26/03</div>
+                <div class="post-tag">AUTORIDADE</div>
+            </div>
+            
+            <div class="arte-section">
+                <h3>Texto da Arte</h3>
+                <div class="arte-content">POR QUE O CONSULADO 
+NEGA VISTOS?
+
+🎯 ELES PROCURAM 3 COISAS:
+
+✅ INTENÇÃO DE VOLTAR
+✅ CONDIÇÕES FINANCEIRAS
+✅ VERACIDADE DAS INFORMAÇÕES
+
+Entenda o que o oficial
+consular avalia em você
+
+VISTO GARANTIDO
+Preparação estratégica</div>
+            </div>
+            
+            <div class="legenda-section">
+                <h3>Legenda/Texto Auxiliar</h3>
+                <div class="legenda-content">
+                    <p>🎯 Quer saber o que REALMENTE passa na cabeça do oficial consular?</p>
+                    
+                    <p>Vou te explicar de forma clara: o consulado americano não está tentando te barrar. Eles só querem ter certeza de 3 coisas:</p>
+                    
+                    <p><strong>1️⃣ VOCÊ VAI VOLTAR PRO BRASIL? 🇧🇷</strong><br>
+                    - Tem emprego fixo aqui?<br>
+                    - Tem família no Brasil?<br>
+                    - Tem bens em seu nome?<br>
+                    - Tem motivos fortes pra voltar?</p>
+                    
+                    <p><strong>2️⃣ VOCÊ TEM CONDIÇÕES DE SE MANTER LÁ? 💰</strong><br>
+                    - Renda compatível com a viagem?<br>
+                    - Reservas financeiras?<br>
+                    - Quem vai pagar a viagem?<br>
+                    - Quanto tempo vai ficar?</p>
+                    
+                    <p><strong>3️⃣ VOCÊ ESTÁ SENDO HONESTO? 📋</strong><br>
+                    - O DS-160 bate com a realidade?<br>
+                    - Suas respostas são coerentes?<br>
+                    - Você demonstra confiança?<br>
+                    - Não tem contradições?</p>
+                    
+                    <p>💡 SEGREDO: Quando você entende O QUE eles procuram, fica muito mais fácil se preparar da forma certa!</p>
+                    
+                    <p>É exatamente isso que fazemos na Visto Garantido:</p>
+                    
+                    <p>✅ Analisamos seu perfil com tecnologia própria<br>
+                    ✅ Identificamos seus pontos fortes<br>
+                    ✅ Fortalecemos os pontos fracos<br>
+                    ✅ Te preparamos estrategicamente</p>
+                    
+                    <p>E o melhor: se após 3 tentativas não conseguir, DEVOLVEMOS 100% do valor! 🛡️</p>
+                    
+                    <p>💬 Já tentou tirar visto e foi negado? Conta aqui nos comentários!</p>
+                    
+                    <div class="hashtags">#VistoAmericano #ConsultoriaVisto #VistoEUA #Consulado #EntrevistaConsular #DisneyWorld #ViagemEUA #Miami #Orlando #VistoB2 #VistoNegado</div>
+                </div>
+            </div>
+            
+            <div class="stories-section">
+                <h3>📱 Stories do Dia</h3>
+                <div class="story-item">
+                    <span class="story-number">Story 1:</span> "A VERDADE sobre o que o consulado avalia 👀"
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 2-4:</span> Explicação dos 3 pontos (1 por story com design atrativo)
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 5:</span> Enquete: "Você tem vínculos fortes com o Brasil?" Sim / Não tenho certeza
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 6:</span> "Se você respondeu 'não tenho certeza', precisa de análise de perfil!"
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 7:</span> "Fazemos isso gratuitamente no primeiro contato 📲" + Link
+                </div>
+            </div>
+        </div>
+
+        <!-- POST 3 -->
+        <div class="post">
+            <div class="post-header">
+                <div class="post-title">📌 SEXTA-FEIRA - 28/03</div>
+                <div class="post-tag">VENDAS + GARANTIA</div>
+            </div>
+            
+            <div class="arte-section">
+                <h3>Texto da Arte</h3>
+                <div class="arte-content">E SE O VISTO 
+FOR NEGADO?
+
+🛡️ GARANTIA 
+VISTO GARANTIDO:
+
+Visto negado em até 
+3 tentativas?
+
+💰 DEVOLVEMOS 
+100% DO VALOR
+
+Você não tem nada a perder
+E um sonho a conquistar!
+
+VISTO GARANTIDO</div>
+            </div>
+            
+            <div class="legenda-section">
+                <h3>Legenda/Texto Auxiliar</h3>
+                <div class="legenda-content">
+                    <p>🛡️ A pergunta que TODO MUNDO faz: "E se meu visto for negado?"</p>
+                    
+                    <p>Olha, eu vou ser sincero com você: NINGUÉM pode garantir 100% de aprovação. Nem eu, nem nenhuma assessoria séria.</p>
+                    
+                    <p>Por quê? Porque a decisão final é SEMPRE do oficial consular.</p>
+                    
+                    <p><strong>MAS… 🤔</strong></p>
+                    
+                    <p>A gente GARANTE nosso trabalho! E isso faz TODA a diferença!</p>
+                    
+                    <p><strong>✅ NOSSA GARANTIA:</strong></p>
+                    
+                    <p>Se você seguir toda nossa orientação e mesmo assim tiver o visto negado em até 3 tentativas, a gente DEVOLVE 100% do valor investido na assessoria!</p>
+                    
+                    <p><strong>💡 Isso significa que:</strong></p>
+                    
+                    <p>→ Você NÃO corre risco financeiro<br>
+                    → Você TEM uma assessoria de qualidade<br>
+                    → Você VAI com preparação máxima<br>
+                    → Você CONTA com tecnologia e expertise<br>
+                    → Você TEM 3 simulações de entrevista</p>
+                    
+                    <p><strong>🎯 INVESTIMENTO: R$ 697,00</strong></p>
+                    
+                    <p>Pode parcelar em até 12x no cartão ou pagar no Pix!</p>
+                    
+                    <p>Compare: uma negativa custa US$ 185 de taxa consular + passagens + hotéis perdidos. Investir em preparação é economia inteligente! 💰</p>
+                    
+                    <p>⚠️ IMPORTANTE: Não garantimos aprovação (isso é impossível), mas garantimos nosso SERVIÇO. A gente faz nossa parte com excelência!</p>
+                    
+                    <p>🚀 Pronto pra realizar o sonho americano com SEGURANÇA?</p>
+                    
+                    <p>📲 Chama no direct: "QUERO GARANTIA" e vamos conversar!</p>
+                    
+                    <div class="hashtags">#VistoGarantido #VistoAmericano #AssessoriaVisto #VistoEUA #GarantiaVisto #VistoB2 #EUA #ViagemEUA #Disney #Miami #Orlando #NovaYork #ConsultoriaVisto</div>
+                </div>
+            </div>
+            
+            <div class="stories-section">
+                <h3>📱 Stories do Dia</h3>
+                <div class="story-item">
+                    <span class="story-number">Story 1:</span> "SEXTOUU e eu vim falar de GARANTIA 🛡️"
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 2:</span> "Você sabia que somos a ÚNICA assessoria que devolve o valor?"
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 3:</span> Explicação da garantia (design atrativo e claro)
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 4:</span> "Vou te fazer 1 pergunta…"
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 5:</span> "Quanto custa uma NEGATIVA?" Taxa + Passagem + Hotel = mais de R$ 6.000! 😱
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 6:</span> "Quanto custa se PREPARAR do jeito certo?" R$ 697 em até 12x
+                </div>
+                <div class="story-item">
+                    <span class="story-number">Story 7:</span> "Faz sentido investir em preparação, né? 💡" + Caixinha de perguntas
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
